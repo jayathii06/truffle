@@ -1,5 +1,7 @@
 # Truffle - Hyperlocal Food Discovery Platform
 
+Notes - [truffle.pdf](https://github.com/user-attachments/files/36609041/truffle.pdf)
+
 A full-stack community platform where users discover, review, and bookmark the best dishes around them. Built with the MERN stack.
 
 ##  Live Demo
